@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Document</title>
+</head>
+<body>
+    <nav>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+
+                <!--LOGO-->
+                <div class="flex items-center space-y-5">
+                    <img src="./assets/logo.png" class="h-12 mt-5 max-md:h-8"/>
+                </div>
+
+                <!--Desktop-->
+                <div class="hidden lg:flex space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition">Home</a>
+                    <a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition">Listings</a>
+                    <a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition">Let's Move</a>
+                    <a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition">About Us</a>
+                </div>
+
+                <!--Burger Menu-->
+                <button id="burger" class="lg:hidden flex flex-col space-y-1 focus:outline-none">
+                    <span class="block w-6 h-0.5 bg-gray-800"></span>
+                    <span class="block w-6 h-0.5 bg-gray-800"></span>
+                    <span class="block w-6 h-0.5 bg-gray-800"></span>
+                </button>
+            </div>
+        </div>
+        <!--Mobile Menu-->
+            <div id="mobile-menu"
+               class="hidden absolute right-0 w-35 bg-white borderborder-gray-200  shadow-lg text-center py-2 z-10">
+                <a href="#" class="block px-4 py-2 text-gray-700 hover:text-blue-600 font-medium transition">Home</a>
+                <a href="#" class="block px-4 py-2 text-gray-700 hover:text-blue-600 font-medium transition">Listings</a>
+                <a href="#" class="block px-4 py-2 text-gray-700 hover:text-blue-600 font-medium transition">Let's Move</a>
+                <a href="#" class="block px-4 py-2 text-gray-700 hover:text-blue-600 font-medium transition">About Us</a>
+            </div>
+            </div>
+    </nav>
+
+    <!--background-->
+    <div class="relative">
+        <img src="./image/header-image.jfif" 
+        class="mt-10 object-cover h-[850px] w-full object-center brightness-90"
+        />
+
+        <!--text-->
+        <div class="flex flex-col justify-end items-center px-4 text-white pb-9 inset-0 absolute max-md:justify-center">
+            <h3 class="text-2xl max-md:[20px] max-md:text-center font-arial tracking-wide font-semibold">
+                MARCI METZGER - THE RIDGE REALITY GROUP
+            </h2>
+            <h1 class="text-[55px] max-md:text-[40px] max-md:text-center font-serif mt-3 tracking-wider">
+                PAHRUMP  REALTOR
+            </h1>
+            <button class="border p-3 w-[200px] rounded-full bg-white text-black max-md:w-[300px]">
+                Call Now
+            </button>
+        </div>
+    </div>
+
+    <!--Marci Metzger-->
+    <div class="bg-black h-[800px] relative flex flex-col justify-center gap-10 items-center text-white">
+            <h2 class="text-4xl font-serif tracking-wider mt-15">
+                MARCI METZGER
+            </h2>
+            <img src="./image/Marci-profile.webp" class="rounded-full cursor-pointer max-lg:h-[300px]"/>
+            <span class="text-2xl max-lg:text-xl">REALTOR FOR NEARLY 3 DECADES!</span>
+            <span class="text-2xl">206-919-6886</span>
+    </div>
+
+    <!--Get it Sold-->
+        <div class="bg-white h-auto text-center mt-20 px-4 md:px-0">
+            <h1 class="font-extralight text-4xl font-serif mb-20">GET IT SOLD</h1>
+
+        <!--first image-->
+            <div class="flex flex-col md:flex-row justify-center gap-10 max-lg:gap-0 py-10 items-center max-lg:px-3">
+                <img src="./image/image-1.webp" class="max-w-full md:max-w-[400px]"/>
+
+                <div class="flex flex-col mt-5 md:mt-0 max-w-[550px]">
+                    <h1 class="text-3xl font-bold mb-7 max-lg:text-[18px]">
+                        Top Residential Sales Last 5 Years
+                    </h1>
+                <h3 class="text-lg leading-relaxed max-lg:text-sm">
+                    We helped nearly 90 clients in 2021, and closed 28.5 million in sales! 
+                    Our team works hard everyday to grow and learn, so that we may continue to 
+                    excel in our market. Our clients deserve our 
+                    best, & we want to make sure our best is better every year.
+                </h3>
+                </div>
+            </div>
+
+        <!--2nd image-->
+            <div class="flex flex-col md:flex-row-reverse justify-center max-lg:gap-0 gap-10 py-10 items-center max-lg:px-3">
+                <img src="./image/image-2.webp" class="max-w-full md:max-w-[400px]" />
+
+                <div class="max-w-[550px] text-left mt-5 md:mt-0">
+                    <h1 class="text-3xl text-center font-bold mb-7 max-lg:text-[18px]">
+                        Don't Just List it...
+                </h1>
+                <h3 class="text-lg leading-relaxed max-lg:text-sm text-center">
+                    Get it SOLD! We exhaust every avenue to ensure our listings are at the 
+                    fingertips of every possible buyer, getting you top dollar for your home.
+                </h3>
+                </div>
+            </div>
+
+        <!--3rd image-->
+            <div class="flex flex-col md:flex-row justify-center max-lg:gap-0 gap-10 py-10 items-center mb-20">
+                <img src="./image/image-1.webp" class="max-w-full md:max-w-[400px]" />
+
+                <div class="flex flex-col mt-5 md:mt-0 max-w-[550px]">
+                    <h1 class="text-3xl font-bold mb-7 max-lg:text-[18px]">
+                        Guide to Buyers
+                    </h1>
+                <h3 class="text-lg leading-relaxed max-lg:text-sm">
+                    Nobody knows the market like we do. Enjoy having a pro at your service. 
+                    Market analysis, upgrades lists, contractors on speed dial, & more!
+                </h3>
+                </div>
+            </div>
+        </div>
+
+  <!-- Top Image Section -->
+  <div class="relative h-[450px] flex items-center justify-center">
+    <img src="./assets/search-listing-bg.jpg" 
+        class="absolute inset-0 w-full h-full object-cover object-center"
+     />
+    <div class="absolute inset-0 bg-black/40"></div>
+
+    <h1 class="relative text-white text-4xl font-serif font-semibold text-center px-4">
+      Find Your Dream Home
+    </h1>
+  </div>
+
+  <!-- Search Section -->
+  <div class="py-10 px-6">
+    <h2 class="text-2xl font-serif text-rose-900 mb-6 text-center max-lg:text-center">
+      Search Listings
+    </h2>
+
+    <form class="grid grid-cols-3 gap-6 max-w-6xl mx-auto max-lg:grid-cols-1">
+
+      <!-- Location -->
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Location</label>
+        <select class="w-full border border-gray-300 rounded-md px-3 py-2 focus:ring-2 focus:ring-rose-400 outline-none">
+          <option>Select Location</option>
+        </select>
+      </div>
+
+      <!-- Type -->
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Type</label>
+        <select class="w-full border border-gray-300 rounded-md px-3 py-2 focus:ring-2 focus:ring-rose-400 outline-none">
+          <option>Select Type</option>
+        </select>
+      </div>
+
+      <!-- Sort By -->
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Sort By</label>
+        <select class="w-full border border-gray-300 rounded-md px-3 py-2 focus:ring-2 focus:ring-rose-400 outline-none">
+          <option>Default</option>
+        </select>
+      </div>
+
+      <!-- Bedrooms -->
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Bedrooms</label>
+        <select class="w-full border border-gray-300 rounded-md px-3 py-2 focus:ring-2 focus:ring-rose-400 outline-none">
+          <option>Any Number</option>
+        </select>
+      </div>
+
+      <!-- Baths -->
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Baths</label>
+        <select class="w-full border border-gray-300 rounded-md px-3 py-2 focus:ring-2 focus:ring-rose-400 outline-none">
+          <option>Any Number</option>
+        </select>
+      </div>
+
+      <!-- Min Price -->
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Min Price</label>
+        <input type="text" placeholder="₱" class="w-full border border-gray-300 rounded-md px-3 py-2 focus:ring-2 focus:ring-rose-400 outline-none" />
+      </div>
+
+      <!-- Max Price -->
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Max Price</label>
+        <input type="text" placeholder="₱" class="w-full border border-gray-300 rounded-md px-3 py-2 focus:ring-2 focus:ring-rose-400 outline-none" />
+      </div>
+
+      <!-- Button -->
+      <div class="col-span-3 flex justify-center mt-4 max-lg:col-span-1">
+        <button type="submit" class="bg-gray-200 text-gray-600 font-semibold px-10 py-3 rounded-full hover:bg-gray-300 transition">
+          SEARCH NOW
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <!--space-->
+  <div class="bg-black h-[100px]"></div>
+
+  <!--sponsor-->
+    <div class="bg-white py-10">
+        <div class="flex justify-evenly items-center flex-wrap max-lg:gap-6">
+            <img src="./assets/ridge-logo.webp" class="h-30 object-contain" alt="Ridge Realty Group" />
+            <img src="./assets/equal-house-opportunity-logo.webp" class="h-30 object-contain" alt="Equal Housing Opportunity" /> 
+            <img src="./assets/realtor-logo.webp" class="h-30 object-contain" alt="Realtor Logo" />
+            <img src="./assets/pahrump-logo.webp" class="h-30 object-contain" alt="Pahrump Valley Chamber of Commerce" />
+        </div>
+    </div>
+
+   <!--Photo gallery-->
+    <div class="bg-black min-h-[800px] flex flex-col items-center justify-center py-10 max-md:min-h-[400px]">
+
+        <h2 class="text-white mb-10 font-serif text-3xl">PHOTO GALLERY</h2>
+
+        <div class="w-[90%] max-w-5xl bg-white rounded-2xl shadow-lg overflow-hidden">
+            <!-- Main Image -->
+            <div class="relative w-full h-[450px] overflow-hidden max-lg:h-[350px] max-md:h-[250px]">
+                <img src="./image/photo-1.webp" class="slide absolute inset-0 w-full h-full object-cover opacity-100 transition-opacity duration-1000">
+                <img src="./image/photo-2.webp" class="slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000">
+                <img src="./image/photo-3.webp" class="slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000">
+                <img src="./image/photo-4.webp" class="slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000">
+                <img src="./image/photo-5.webp" class="slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000">
+                <img src="./image/photo-6.webp" class="slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000">
+                <img src="./image/photo-7.webp" class="slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000">
+            </div>
+
+            <!-- Thumbnails -->
+            <div class="flex justify-center gap-4 flex-wrap p-4 bg-black max-lg:gap-3 max-md:gap-2 max-md:hidden">
+                <img src="./image/photo-1.webp" class="thumb w-28 h-20 object-cover rounded-md cursor-pointer ring-2 ring-transparent hover:ring-rose-400 max-lg:w-24 max-lg:h-16 max-md:w-20 max-md:h-14">
+                <img src="./image/photo-2.webp" class="thumb w-28 h-20 object-cover rounded-md cursor-pointer ring-2 ring-transparent hover:ring-rose-400 max-lg:w-24 max-lg:h-16 max-md:w-20 max-md:h-14">
+                <img src="./image/photo-3.webp" class="thumb w-28 h-20 object-cover rounded-md cursor-pointer ring-2 ring-transparent hover:ring-rose-400 max-lg:w-24 max-lg:h-16 max-md:w-20 max-md:h-14">
+                <img src="./image/photo-4.webp" class="thumb w-28 h-20 object-cover rounded-md cursor-pointer ring-2 ring-transparent hover:ring-rose-400 max-lg:w-24 max-lg:h-16 max-md:w-20 max-md:h-14">
+                <img src="./image/photo-5.webp" class="thumb w-28 h-20 object-cover rounded-md cursor-pointer ring-2 ring-transparent hover:ring-rose-400 max-lg:w-24 max-lg:h-16 max-md:w-20 max-md:h-14">
+                <img src="./image/photo-6.webp" class="thumb w-28 h-20 object-cover rounded-md cursor-pointer ring-2 ring-transparent hover:ring-rose-400 max-lg:w-24 max-lg:h-16 max-md:w-20 max-md:h-14">
+                <img src="./image/photo-7.webp" class="thumb w-28 h-20 object-cover rounded-md cursor-pointer ring-2 ring-transparent hover:ring-rose-400 max-lg:w-24 max-lg:h-16 max-md:w-20 max-md:h-14">
+            </div>
+        </div>
+    </div>
+
+<!-- SERVICES -->
+<div class="bg-white py-16">
+  <h1 class="text-center font-serif text-3xl mb-10">OUR SERVICES</h1>
+
+  <div class="flex justify-center items-start gap-10 flex-wrap max-lg:flex-col max-lg:items-center">
+    <!-- Service 1 -->
+    <div class="flex flex-col items-center text-center max-w-xs">
+      <img src="./image/service-1.webp" class="h-[300px] w-full object-cover rounded-lg mb-4" />
+      <h2 class="text-xl font-semibold mb-2">Real Estate Done Right</h2>
+      <h3 class="text-gray-700">
+        Nervous about your property adventure? Don’t be.
+        Whether you're getting ready to buy or sell your
+        residence, looking at investment properties, or
+        just curious about the markets, our team ensures
+        you get the best experience possible!
+      </h3>
+    </div>
+
+    <!-- Service 2 -->
+    <div class="flex flex-col items-center text-center max-w-xs">
+      <img src="./image/service-2.webp" class="h-[300px] w-full object-cover rounded-lg mb-4" />
+      <h2 class="text-xl font-semibold mb-2">Commercial & Residential</h2>
+      <h3 class="text-gray-700">
+        Large or small, condo or mansion, we can find it
+        and get it at the price that's right. Fixer-uppers?
+        Luxury? We can help with all of it! We live, work,
+        and play in this community. Happy to help you
+        find where to put your hard-earned dollars.
+      </h3>
+    </div>
+
+    <!-- Service 3 -->
+    <div class="flex flex-col items-center text-center max-w-xs">
+      <img src="./image/service-3.webp" class="h-[300px] w-full object-cover rounded-lg mb-4" />
+      <h2 class="text-xl font-semibold mb-2">Rely on Expertise</h2>
+      <h3 class="text-gray-700">
+        If you have questions about affordability, credit,
+        and loan options, trust us to connect you with the
+        right people to get the answers you need in a
+        timely fashion. We make sure you feel confident
+        and educated every step of the way.
+      </h3>
+    </div>
+  </div>
+</div>
+
+ <!--socials-->
+    <div class="bg-black py-20">
+        <div class="flex justify-center gap-20 items-center flex-wrap max-lg:gap-6">
+            <img src="./assets/facebook-logo.png" class="h-10 object-contain cursor-pointer" alt="Ridge Realty Group" />
+            <img src="./assets/instagram-logo.png" class="h-10 object-contain cursor-pointer" alt="Equal Housing Opportunity" /> 
+            <img src="./assets/linkedin-logo.png" class="h-10 object-contain cursor-pointer" alt="Realtor Logo" />
+            <img src="./assets/yelp-logo.png" class="h-10 object-contain cursor-pointer" alt="Pahrump Valley Chamber of Commerce" />
+        </div>
+    </div>
+
+<!-- CONTACT SECTION -->
+<div class="bg-white py-16 px-6">
+  <h1 class="text-center text-3xl font-serif text-rose-900 mb-12">CALL OR VISIT</h1>
+
+  <div class="flex justify-center items-start gap-16 max-lg:flex-col max-lg:items-center max-lg:gap-10">
+    <!-- Left Contact Form -->
+    <div class="w-full max-w-md bg-white">
+      <h2 class="text-lg font-semibold mb-4 text-gray-800 text-center lg:text-left">Send Message</h2>
+
+      <form class="flex flex-col gap-4">
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+          <input type="text" class="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-rose-400">
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Email*</label>
+          <input type="email" class="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-rose-400">
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+          <textarea rows="3" class="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-rose-400"></textarea>
+        </div>
+
+        <button type="submit" class="mt-4 bg-gray-200 text-gray-700 font-semibold py-2 rounded-full hover:bg-gray-300 transition">
+          SEND
+        </button>
+      </form>
+
+      <p class="text-xs text-gray-400 mt-4 text-center lg:text-left">
+        This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+      </p>
+    </div>
+
+    <!-- Right Contact Info -->
+    <div class="w-full max-w-md bg-white max-lg:text-center">
+
+      <!-- WhatsApp Button -->
+      <a href="https://wa.me/12069196886" target="_blank"
+         class="inline-flex items-center justify-center gap-2 bg-green-600
+             text-white px-5 py-3 rounded-full mb-6 hover:bg-green-700 transition w-full max-w-xs mx-auto lg:mx-0">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+                 alt="WhatsApp" 
+                 class="w-5 h-5"
+        >
+        Message us on WhatsApp
+      </a>
+
+      <!-- Office Info -->
+      <h2 class="text-lg font-semibold mb-1 text-center lg:text-left">Marci Metzger - THE RIDGE REALTY GROUP</h2>
+      <p class="text-gray-600 mb-2 text-center lg:text-left">
+        3190 HW-160, Suite F, Pahrump, Nevada 89048, United States
+      </p>
+      <p class="text-gray-800 mb-4 font-medium text-center lg:text-left">(206) 919-6886</p>
+
+      <!-- Office Hours -->
+      <h3 class="text-lg font-semibold mb-2 text-center lg:text-left">Office Hours</h3>
+      <ul class="text-gray-700 space-y-1 text-center lg:text-left">
+        <li>Mon – Fri: 08:00 am – 07:00 pm</li>
+        <li>Sat – Sun: 08:00 am – 07:00 pm</li>
+      </ul>
+      <p class="mt-4 text-gray-600 text-sm text-center lg:text-left">
+        Appointments outside office hours available upon request. Just call!
+      </p>
+    </div>
+  </div>
+</div>
+
+
+<script src="index.js"></script>
+</body>
+</html>
